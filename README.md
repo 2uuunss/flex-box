@@ -1,2 +1,3 @@
-# flex-box
-Projet HTML/CSS — M104 · CMC Guelmim
+# flex box
+
+Projet HTML/CSS synchronisé depuis **QuickLab2.0 (M104 · CMC Guelmim — OFPPT)**.
